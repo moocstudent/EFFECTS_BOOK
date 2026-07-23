@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>特效自学 · self-taught effects</title>
+<meta name="description" content="网页特效的中英双语自学站:每一章先看「效果」,再读「解释」。过渡与变换、关键帧动画、滤镜与混合、滚动与鼠标交互、Canvas 粒子——全部配可交互演示与生成的代码。A bilingual self-study site for web effects — see the effect, then read the explanation. Transitions, keyframes, filters, scroll & pointer effects, canvas particles, all with live interactive demos." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+  rel="stylesheet"
+/>
+
+<link rel="stylesheet" href="styles.css?v=1" />
+<link rel="stylesheet" href="fx.css?v=1" />
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React + Babel (pinned) -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin="anonymous"></script>
+
+  <!-- Markdown -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+
+  <!-- App scripts (order matters). ?v bumped on each release to bust caches. -->
+  <script type="text/babel" src="i18n.jsx?v=1"></script>
+  <script type="text/babel" src="data.jsx?v=1"></script>
+  <script type="text/babel" src="viz.jsx?v=1"></script>
+  <script type="text/babel" src="pages.jsx?v=1"></script>
+  <script type="text/babel" src="app.jsx?v=1"></script>
+</body>
+</html>
